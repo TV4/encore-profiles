@@ -11,5 +11,6 @@ x264-crf-parametrized: x264-crf-parametrized.yml
 ad-x264: ad-x264.yml
 ad-x264-apad: ad-x264-apad.yml
 clip-50-fps: clip-50-fps.yml
+shorts: shorts.yml
 ad-x264-4-by-3: ad-x264-4-by-3.yml
 none:
